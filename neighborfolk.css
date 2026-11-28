@@ -82,3 +82,38 @@ footer {
     padding: 1.5em;
     margin-top: 2em;
 }
+.menu-section {
+    margin-top: 2em;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #ffffff;
+}
+
+th, td {
+    padding: 1em;
+    text-align: left;
+    border-bottom: 1px solid #d8cbb8;
+}
+
+th {
+    background-color: #3f4a3c;
+    color: #ffffff;
+}
+
+tr:hover {
+    background-color: #e4ddd2;
+}
+.about-section {
+    background-color: #ffffff;
+    padding: 2em;
+    margin-top: 2em;
+    border-radius: 8px;
+}
+
+.about-section h3 {
+    color: #3f4a3c;
+    margin-bottom: 0.25em;
+}
